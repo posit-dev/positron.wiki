@@ -63,10 +63,10 @@ When writing a function that should return a non-Result type (say, a `bool` mark
 ```
 fn does_thing() -> bool {
 
-  let result || {
+  let result = local! {
     let value = maybe()?.fails()?;
     Ok(())
-  }()
+  }
 
   result.is_ok()
 ```
