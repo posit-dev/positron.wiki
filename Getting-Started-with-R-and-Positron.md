@@ -14,6 +14,8 @@ Next, open Positron and tell it where the kernel lives. Open the Settings UI, an
 
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/470418/197307289-a73d5f29-2c1c-4d2c-ac2c-d9c643d47e90.png">
 
+Alternately, you can use the `ARK: Set Kernel Path` command and point at the above folder.
+
 **Close and reopen Positron** for the setting to take effect.
 
 ### Select the Language Runtime
