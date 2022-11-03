@@ -14,17 +14,18 @@ indent_size = 4
 
 ## Robustness
 
-In general, avoid using `.unwrap()` or `.expect()` -- errors should be handled explicitly, or bubbled via the `?` operator. The flowchart:
+In general, avoid using `.unwrap()` or `.expect()` -- errors should be handled explicitly, or bubbled via the `?` operator.
 
-- Can the error be handled? If so, it should be.
+- Can the error be handled? If so, it should be handled where the error was produced.
 - Is the error fatal? If not, it should be logged, and some "fallback" path should be taken.
 - If the error is fatal, then log the fatal error and panic.
 
 ### Using Results
 
 - If a function can fail (and most can!), it should return a Result type.
+- Consider using `Result<Option<_>>` if the absence of a return value might not be considered an error, but errors might occur while attempting to produce the return value.
 - If the caller should be responsible for handling errors, you can bubble those errors using the [question mark operator `?`](https://doc.rust-lang.org/reference/expressions/operator-expr.html#the-question-mark-operator).
-- If you want to bubble an empty option as an error, you can use `.into_result()?`. See [unwrap.rs](https://github.com/rstudio/positron/blob/main/amalthea/crates/stdext/src/unwrap.rs) for more details.
+- If you want to bubble an empty option as an error, you can use `.into_result()?`. See [unwrap.rs](https://github.com/rstudio/positron/blob/main/amalthea/crates/stdext/src/unwrap.rs) for more details. Be careful in how such errors are handled -- for example, will callers want to log these errors?
 - If your function can return multiple classes of errors, it should return an [anyhow](https://docs.rs/anyhow/latest/anyhow/) Result type.
 - Otherwise, you should define a separate Error enum, and return instances of that Error type when an error occurs. See [error.rs](https://github.com/rstudio/positron/blob/main/amalthea/crates/harp/src/error.rs) for a simple example. (Consider using [thiserror](https://docs.rs/thiserror/latest/thiserror/) when defining such error types.)
 
@@ -43,7 +44,7 @@ A slightly more ergonomic way to handle this is with the `unwrap!()` macro; e.g.
 ```
 let result = unwrap!(might_fail(), Err(error) => {
   log_error(error);
-  return
+  return;
 });
 ```
 
@@ -53,7 +54,6 @@ This allows the "primary" code path to represent the happy path, and the various
 
 - Does the None state represent an error condition? If so, consider converting it to a result with `into_result()`, or (if it's in our code) changing that code to return a Result instead.
 - Prefer unwrapping option types with `if let Some(value) = value { ... }`, or with the `unwrap!()` macro.
-
 
 
 ### Handling Internal / Unused Errors
