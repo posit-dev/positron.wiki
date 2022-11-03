@@ -25,7 +25,7 @@ In general, avoid using `.unwrap()` or `.expect()` -- errors should be handled e
 
 - Rust `enum`s and its facilities for pattern matching are your very best friends. Whenever a particular value might represent different "kinds" of values, you should strongly consider using an `enum` as opposed to (say) a `struct` with some kind of tag.
 - When matching an `enum` that might gain new variants over time, avoid using `_` catch-all patterns. Otherwise, the existing catch-all pattern will automatically catch new variants that the caller might've wanted to handle explicitly!
-- Prefer using `struct` variants over `tuple` variants, especially if the variant accepts multiple arguments of the same type. Otherwise, it can be easier to mix up the arguments, like a function with the signature `(bool, bool, bool, bool)`.
+- Prefer using `struct` variants over `tuple` variants, especially if the variant accepts multiple arguments of the same type. Otherwise, it can be easier to mix up the arguments, much like a function with the signature `(bool, bool, bool, bool)`.
 
 
 ## Using Results
