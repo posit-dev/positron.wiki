@@ -20,7 +20,14 @@ In general, avoid using `.unwrap()` or `.expect()` -- errors should be handled e
 - Is the error fatal? If not, it should be logged, and some "fallback" path should be taken.
 - If the error is fatal, then log the fatal error and panic.
 
-### Using Results
+
+## Using Enums
+
+- Rust `enum`s and its facilities for pattern matching are your very best friends. Whenever a particular value might represent different "kinds" of values, you should strongly consider using an `enum` as opposed to (say) a `struct` with some kind of tag.
+- When matching an `enum` that might gain new variants over time, avoid using `_` catch-all patterns. Otherwise, the existing catch-all pattern will automatically catch new variants that the caller might've wanted to handle explicitly!
+
+
+## Using Results
 
 - If a function can fail (and most can!), it should return a Result type.
 - Consider using `Result<Option<_>>` if the absence of a return value might not be considered an error, but errors might occur while attempting to produce the return value.
@@ -50,13 +57,13 @@ let result = unwrap!(might_fail(), Err(error) => {
 
 This allows the "primary" code path to represent the happy path, and the various branches to represent "error" paths.
 
-### Using Options
+## Using Options
 
 - Does the None state represent an error condition? If so, consider converting it to a result with `into_result()`, or (if it's in our code) changing that code to return a Result instead.
 - Prefer unwrapping option types with `if let Some(value) = value { ... }`, or with the `unwrap!()` macro.
 
 
-### Handling Internal / Unused Errors
+## Handling Internal / Unused Errors
 
 When writing a function that should return a non-Result type (say, a `bool` marking whether something succeeded or not, where any potential errors aren't relevant to the caller), then you can consider using the following pattern:
 
