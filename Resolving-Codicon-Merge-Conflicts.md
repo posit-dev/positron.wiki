@@ -28,6 +28,18 @@ git clone git@github.com:rstudio/vscode-codicons.git
 > **Note**
 > It's important to place this clone in the same directory as your Positron clone, since later steps presume this layout on disk.
 
+When you are done, you should see:
+
+```
+[~/work] ls -la
+total 0
+drwxr-xr-x   4 brian.lambert  staff   128 Dec  5 13:42 .
+drwxr-x---+ 77 brian.lambert  staff  2464 Dec  5 13:44 ..
+drwxr-xr-x  47 brian.lambert  staff  1504 Dec  5 13:10 positron
+drwxr-xr-x  23 brian.lambert  staff   736 Dec  5 13:19 vscode-codicons
+[~/work] 
+```
+
 ### Step 3: Merge upstream
 
 Next, merge the upstream repository `microsoft/vscode-codicons` .
@@ -41,7 +53,6 @@ git fetch upstream
 git merge upstream/main
 ```
 
-
 ### Step 4: Resolve Merge Conflicts
 
 Resolve any merge conflicts from the upstream merge, paying special attention to the `mappings.json` file. Commit the merge.
@@ -50,24 +61,24 @@ Resolve any merge conflicts from the upstream merge, paying special attention to
 git commit
 ```
 
-### Step 5: Rebuild Distribution
+### Step 5: Rebuild Codicons Distribution
 
-From your vscode-codicons directory, run the `dev` npm task:
+From your vscode-codicons directory, run the `build` npm task:
 
+```bash
+npm run build
 ```
-npm run dev
+
+This will update the contents of the `vscode-codicons/dist` folder, which will need to be committed. Commit and push these changes to the vscode-codicon repository.
+
+### Step 6: Update codicons.ttf Font File in Positron
+
+From your vscode-codicons directory, run the `replace-in-positron` npm task:
+
+```bash
+npm run replace-in-positron
 ```
 
-### Step 6: Commit Binaries
+This will update the `src/vs/base/browser/ui/codicons/codicon/codicon.ttf` file in your positron folder.
 
-The above step will update the following binaries:
-
-1. codicon.css
-2. codicon.svg
-3. codicon.ttf
-
-in both the *vscode-codicon* **and** *positron* respositories. Commit the new binaries in both repositories and you're good to go!
-
-
-
-
+Commit and push this change and you should be all set!
