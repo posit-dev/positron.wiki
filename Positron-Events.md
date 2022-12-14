@@ -14,3 +14,8 @@ To add a new language runtime event, it should suffice to:
 - From the repository root, run `npx ts-node positron/scripts/generate-events.ts`.
 
 After running this, you should see the relevant event definitions updated.
+
+
+## Supporting new Language Runtimes
+
+If you're implementing a new language runtime that is bundled with Positron, you may need to update the [positron/scripts/generate-events.ts](https://github.com/rstudio/positron/blob/main/positron/scripts/generate-events.ts) script to support code generation in your language pack. For now, you will need to update the script directly; we don't yet have a coherent public API for adding / generating definitions in new files.
