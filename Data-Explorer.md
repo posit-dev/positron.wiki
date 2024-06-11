@@ -10,7 +10,7 @@ The Data Explorer has three primary components, discussed in greater detail in t
 
 ## Open a dataframe in the Data Explorer
 
-Each instance of the Data Explorer tool is powered by a language runtime and can display dataframes in Python (`pandas`) or R (`data.frame`, `tibble`, `data.table`). Additional Python dataframe libraries will be added in the future. 
+Each instance of the Data Explorer tool is powered by a language runtime and can display dataframes in Python (`pandas`) or R (`data.frame`, `tibble`, `data.table`). `polars` dataframes are prioritized next and additional Python dataframe libraries will be added in the future. 
 
 Each instance of the data explorer will be refreshed with changes made to the underlying data. This allows combined workflows between the UI-centric Data Explorer and a code-first approach.
 
