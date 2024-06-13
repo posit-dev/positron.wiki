@@ -5,10 +5,10 @@
 
 Positron might be a good fit for you today if...
 
-- you use VS Code for data science (Python or R) and have been frustrated or unsatisfied with using such a general purpose IDE for data-specific work.
+- you use VS Code for data science (Python or R) and have been frustrated or unsatisfied with using such a general purpose text editor for data-specific work.
 - you use Jupyterlab for data science (Python or R) and are ready for a more powerful, fully featured IDE.
 - you use RStudio but have been frustrated by its constraints and want more ability customize your IDE.
-- you use multiple languages in your day-to-day data science work, like R and Rust.
+- you use additional languages in your day-to-day data science or package development work, like Rust, C++, or JavaScript.
 
 ## Machine Prerequisites
 
@@ -47,7 +47,7 @@ pak::pak("r-lib/pkgload")
 
 Install Positron from our [Releases](https://github.com/posit-dev/positron/releases) page. 
 
-Currently, Positron is producing beta release builds from a continuous integration (CI) system for macOS, Windows, and Linux. Release builds are tagged with a version number on our Github repository. Select the release you want to download, then click on **Assets** and download the `.dmg` (for Mac), `.exe` (for Windows), or `.deb` (for Linux) file. These builds are available under an [evaluation license](https://github.com/posit-dev/positron?tab=License-1-ov-file).
+Currently, Positron is producing beta release builds from a continuous integration (CI) system for macOS, Windows, and Linux. Release builds are tagged with a version number on our Github repository. Select the release you want to download, then click on **Assets** and download the `.dmg` (for Mac), `.exe` (for Windows), or `.deb` (for Linux) file.
 
 ## VS Code Extensions
 
