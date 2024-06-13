@@ -1,3 +1,15 @@
+## Is Positron For Me?
+
+> [!NOTE]
+> Positron is an early stage project under active development. We don't expect it to be the best fit for everyone doing data science right away.
+
+Positron might be a good fit for you today if...
+
+- you use VS Code for data science (Python or R) and have been frustrated or unsatisfied with using such a general purpose IDE for data-specific work.
+- you use Jupyterlab for data science (Python or R) and are ready for a more powerful, fully featured IDE.
+- you use RStudio but have been frustrated by its constraints and want more ability customize your IDE.
+- you use multiple languages in your day-to-day data science work, like R and Rust.
+
 ## Machine Prerequisites
 
 Before installing Positron, ensure your Python and/or R environments are ready to work with Positron. You don't need to install both, but Positron does not bundle either Python or R.
