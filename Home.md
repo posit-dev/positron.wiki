@@ -7,7 +7,7 @@ Positron might be a good fit for you today if...
 
 - you use VS Code for data science (Python or R) and have been frustrated or unsatisfied with using such a general purpose text editor for data-specific work.
 - you use Jupyterlab for data science (Python or R) and are ready for a more powerful, fully featured IDE.
-- you use RStudio but have been frustrated by its constraints and want more ability customize your IDE.
+- you use RStudio but have been frustrated by its constraints and want more ability to customize or extend your IDE.
 - you use additional languages in your day-to-day data science or package development work, like Rust, C++, or JavaScript.
 
 ## Machine Prerequisites
@@ -65,7 +65,7 @@ Posit is a major sponsor of OpenVSX.
 
 Almost all extensions for Visual Studio Code work great with Positron, and in fact Positron is built with this kind of extensibility in mind. There are two known exceptions:
 
--   [R extension](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r): The R language support in Positron is a direct replacement for the features in this extension, and we do not plan for them to work well together. If there are features in this extension you miss, please let us know. If you use this extension and have code in your `.Rprofile` for better behavior in the terminal, you will need to update it so that code is not run in Positron:
+-   [R extension](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r): The R language support in Positron is a direct replacement for the features in this extension, and we do not plan for them to work well together. If there are features in this extension you miss, please let us know. If you use this extension and have code in your `.Rprofile` for better behavior in the terminal, you will need to update it so that section of your `.Rprofile` is not run in Positron:
 
 ```r
 if (interactive() && Sys.getenv("RSTUDIO") == "" && Sys.getenv("POSITRON") == "") {
