@@ -15,6 +15,8 @@ Positron tries to start R for R users and Python for Python users by checking to
 
 When Positron starts in a workspace that has been used before, it will start the same interpreter(s) that were running the last time that you used that workspace.
 
+If Positron starts an interpreter you don't need, just shut it down (using the Power button in Console or the upper right) and it will stop starting automatically in that workspace. 
+
 ## Implicit Startup
 
 In addition to starting up an interpreter when the workspace is first opened, Positron will also automatically start an interpreter when it looks like one is needed. For example, R will start:
