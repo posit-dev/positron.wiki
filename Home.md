@@ -18,7 +18,7 @@ Before installing Positron, ensure your Python and/or R environments are ready t
 
 Positron works with [actively supported versions](https://devguide.python.org/versions/#versions) of Python, from 3.8 to Python 3.12. We recommend [pyenv](https://github.com/pyenv/pyenv) and [pyenv for Windows](https://github.com/pyenv-win/pyenv-win) for managing Python versions.
 
-Positron communicates with Python via the IPykernel package, so it needs to be installed for the Python environment you want to use with Positron. You can install IPykernel as follows:
+Positron communicates with Python via the IPykernel package, so it needs to be installed for the Python environment you want to use with Positron. If you are managing your Python project using a tool like venv or conda, add `ipykernel` to your `requirements.txt` file. You can install IPykernel manually as follows:
 
 ``` bash
 python3 -m pip install ipykernel
