@@ -1,6 +1,6 @@
 ### What programming languages are supported in Positron?
 * R and Python are first-class supported languages via efforts here at Posit.
-* Additional languages typically used in package development are supported via 3rd party extensions, including Rust, Javascript/Typescript, C/C++, or Lua.
+* Additional languages typically used in package development are supported via existing 3rd party extensions, that do not make use of the full Positron data science experience. Some examples include Rust, Javascript/Typescript, C/C++, or Lua. 
 * Positron provides public APIs for additional data-science languages to be supported in the future.
 
 ### Is RStudio going away?
