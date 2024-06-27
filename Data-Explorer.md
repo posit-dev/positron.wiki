@@ -3,18 +3,18 @@ The Data Explorer is intended to complement code-first exploration of data, allo
 The Data Explorer has three primary components, discussed in greater detail in the sections below:  
 
 * Data Grid: Spreadsheet-like display of the individual cells and columns, as well as sorting  
-* Summary panel: Summary statistics and missing data for each column  
-* Filter bar: Ephemeral filters for specific columns  
+* Summary panel: Column name, type and missing data percentage for each column  
+* Filter bar: Ephemeral filters for specific columns 
 
 ![](images/data-explorer.png)
 
 ## Open a dataframe in the Data Explorer
 
-Each instance of the Data Explorer tool is powered by a language runtime and can display dataframes in Python (`pandas`) or R (`data.frame`, `tibble`, `data.table`). `polars` dataframes are prioritized next and additional Python dataframe libraries will be added in the future. 
+Each instance of the Data Explorer tool is powered by a language runtime and can display dataframes in Python (`pandas`) or R (`data.frame`, `tibble`, `data.table`). We also have experimental support for `polars`, and additional Python dataframe libraries will be added in the future.  
 
 Each instance of the data explorer will be refreshed with changes made to the underlying data. This allows combined workflows between the UI-centric Data Explorer and a code-first approach.
 
-To open a new instance of the Data Explorer on a specific data frame:  
+To open a new instance of the Data Explorer on a specific data frame, use one of the following methods:  
 
 * Navigate to the variables pane and click on the Data Explorer icon for a specific dataframe object  
 * Use the language runtime directly:  
@@ -37,7 +37,7 @@ The summary panel displays a vertical scrolling list of all of the column names 
 
 ![](images/data-explorer-summary-panel.png)
 
-Each column can be expanded by clicking on the dropdown icon to display additional summary statistics that vary by column type. Double clicking on a column name will also bring the column into focus in the data grid, allowing for quickly navigating wider data. The summary panel can be placed on the left or right side of the Data Explorer or temporarily hidden via the Layout control.
+Double clicking on a column name will also bring the column into focus in the data grid, allowing for quickly navigating wider data. The summary panel can be placed on the left or right side of the Data Explorer or temporarily hidden via the Layout control.
 
 ## Filter bar
 
