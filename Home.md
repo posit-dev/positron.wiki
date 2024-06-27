@@ -61,6 +61,8 @@ OpenVSX includes most popular VS Code extensions, but not all; some authors do n
 
 Posit is a major sponsor of OpenVSX.
 
+In offline or other environments, users may need to manually install extensions rather than relying on the search and install capabilities from the Positron extensions tab. Users can install extensions saved as `.vsix` files. See the "Extensions: Install from VSIX" command via the Command Palette (Cmd/Ctrl+Shift+P) or via the “...” in the top right of the Extensions tab.
+
 ### Compatibility
 
 Almost all extensions for Visual Studio Code work great with Positron, and in fact Positron is built with this kind of extensibility in mind. There are two known exceptions:
