@@ -3,6 +3,17 @@
 * Additional languages typically used in package development are supported via existing 3rd party extensions, that do not make use of the full Positron data science experience. Some examples include Rust, Javascript/Typescript, C/C++, or Lua. 
 * Positron provides public APIs for additional data-science languages to be supported in the future.
 
+### How is Positron different from RStudio, VS Code, or Jupyter notebooks?
+* Positron has first-class, built-in support for R and/or Python via an integrated Console, with extensibility options for other languages in the future. This includes specialized views and panes throughout Positron such as a Data Explorer, Connections Pane, Variables Pane, and more.
+* Positron runs the interpreter separately from the IDE, so unlike in RStudio a crash in R/Python will not crash the IDE. It also means that you can swap between versions of your preferred language on the fly without a full reload of the IDE, just the integrated console.
+* Positron supports VS Code compatible extensions (.vsix files), allowing for the extensibility of capabilities beyond the core IDE itself. By building on Code OSS, Positron gets rich text editor capabilities and access to 1,000s of community extensions out of the box.
+* Positron is deeply focused on native data science workflows; it provides a batteries-included and cohesive experience beyond that of a general-purpose IDE or text editor such as VS Code. 
+
+### Why build a new IDE rather than VS Code extensions?
+* Our aspirations for Positron go far beyond what is possible via just extensions. Ultimately, VS Code's Extension API doesn't give us enough leverage to modify the main "workbench" surface.
+* To deliver a truly good data science experience, we need to change and augment core components and UI elements that are outside the scope of VS Code's extension API.
+* We have developed some components as extensions for use in both Positron and VS Code, such as Quarto and Shiny for R/Python. However, given the additional API surface in Positron, we plan to progressively enhance these and future extensions when installed in Positron.
+
 ### Is Quarto supported?
 * The Quarto extension is required to enable full use of Quarto and `.qmd` files
 * Open the Extensions tab via the vertical action bar on the left side of Positron
