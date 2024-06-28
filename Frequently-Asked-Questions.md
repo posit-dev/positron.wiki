@@ -27,6 +27,7 @@
 * If you're currently using RStudio and are happy with the experience, you can continue to enjoy RStudio. RStudio includes 10+ years of applied optimizations for R data analysis and package development.
 
 ### I'm coming from RStudio, and the Keymap is confusing
+* Check out the [RStudio Keymap](https://github.com/posit-dev/positron/wiki/Keyboard-Shortcuts#rstudio-keymap) section of our Wiki.
 You can replace the existing Keymap that tries to avoid overwriting or conflicting with existing defaults by:
 * Open Preferences: Open Settings via the Command Palette (Cmd/Ctrl+Shift+P) or the Gear icon at the bottom left of Positron
 * Search for Keymap
