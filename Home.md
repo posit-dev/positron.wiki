@@ -55,7 +55,10 @@ Currently, Positron is producing beta release builds from a continuous integrati
 
 ## VS Code Extensions
 
-Since Positron is a fork of [Code OSS](https://github.com/microsoft/vscode), you can use VS Code extensions in Positron. Your extensions installed for Positron are _separate_ from the extensions you have installed for VS Code, and they will not interfere with each other. Positron bundles several extensions, including those for Jupyter notebooks and Pyright. Positron does _not_ currently bundle the Quarto or Shiny extensions, so you will need to install those if you want to use them.
+Since Positron is a fork of [Code OSS](https://github.com/microsoft/vscode), you can use VS Code extensions in Positron. Your extensions installed for Positron are _separate_ from the extensions you have installed for VS Code, and they will not interfere with each other. Positron bundles several extensions, including those for Jupyter notebooks and Pyright. To see bundled extensions, search for `@builtin` under the Extensions tab. To further filter the list, you can add a search term, such as `@builtin Positron`
+
+> [!NOTE]
+> Positron does _not_ currently bundle the [Quarto](https://open-vsx.org/extension/quarto/quarto) or [Shiny](https://open-vsx.org/extension/posit/shiny) extensions, so you will need to install those if you want to use them.
 
 ### Installing Extensions
 
