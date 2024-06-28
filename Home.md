@@ -3,12 +3,16 @@
 > [!NOTE]
 > Positron is an early stage project under active development. We don't expect it to be the best fit for everyone doing data science right away.
 
-Positron might be a good fit for you today if...
+#### Positron might be a good fit for you today if...
+* you use VS Code for data science (Python or R) but wish it included a dedicated console, variables pane, data explorer, and other affordances for your data-specific work.
+* you use Jupyterlab for data science (Python or R) and are ready for a more powerful, fully-featured IDE.
+* you use RStudio and want more ability to customize or extend your IDE.
+* you use additional languages in your day-to-day data science or package development work, like Rust, C++, JavaScript, or Lua.
 
-- you use VS Code for data science (Python or R) and have been frustrated or unsatisfied with using such a general purpose text editor for data-specific work.
-- you use Jupyterlab for data science (Python or R) and are ready for a more powerful, fully featured IDE.
-- you use RStudio but have been frustrated by its constraints and want more ability to customize or extend your IDE.
-- you use additional languages in your day-to-day data science or package development work, like Rust, C++, or JavaScript.
+#### Positron might _not_ be a good fit for you today if...
+* you need stable, polished software. Positron is still in beta, and some features are unstable or unfinished.
+* you need all the features of the RStudio IDE. Positron doesn’t have all RStudio’s features; some notable absences are inline output for Quarto and R Markdown, profiling, Sweave, RStudio Add-In support, etc.
+* you use remote development features (e.g. dev containers, remote SSH); these are not supported in Positron yet. However, providing tools for Remote SSH is on our roadmap.
 
 ## Machine Prerequisites
 
