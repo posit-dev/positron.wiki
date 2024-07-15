@@ -27,7 +27,7 @@ Most of these output channels have a log level associated with them that you can
 
 ## Developer Tools
 
-When looking for the source of an error, the developer tools can be helpful. From the Command Palette, run the _Developer: Toggle Developer Tools_ command.
+When looking for the source of an error, the developer tools can be helpful. From the Command Palette, run the _Developer: Toggle Developer Tools_ command. Then, from the Developer Tools panel that appears, select the _Console_ tab.
 
 If you see an error in the developer tools related to the issue you're seeing, please include it when filing an issue on Github.
 
