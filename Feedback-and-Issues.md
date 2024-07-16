@@ -34,6 +34,6 @@ When filing an issue, please include the following:
 
 ### After Filing an Issue
 
-We're a small team, so it make take some time for us to follow up! Watch your issue for questions or clarifications from the team. 
+We're a small team, so it may take some time for us to follow up! Watch your issue for questions or clarifications from the team. 
 
 If your issue is fixed by the Positron team, don't close it yourself -- someone from the team will close the issue once we've verified the fix internally.
