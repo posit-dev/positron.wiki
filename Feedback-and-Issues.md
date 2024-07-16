@@ -31,3 +31,9 @@ When filing an issue, please include the following:
 - Steps to reproduce the issue.
 - What you saw happen, and what you *expected* to see happen.
 - Any relevant error logs from the Developer Tools console. 
+
+### After Filing an Issue
+
+We're a small team, so it make take some time for us to follow up! Watch your issue for questions or clarifications from the team. 
+
+If your issue is fixed by the Positron team, don't close it yourself -- someone from the team will close the issue once we've verified the fix internally.
