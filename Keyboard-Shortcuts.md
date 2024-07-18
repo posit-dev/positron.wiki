@@ -55,3 +55,20 @@ The following RStudio keymappings will be enabled:
 | <kbd>Cmd/Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> |  Insert section | 
 | <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd> | Open global keybindings list |
 | <kbd>Alt</kbd>+<kbd>-</kbd> | Insert left assignment operator `<-` |
+
+## Custom Shortcuts
+
+Because Positron is built on top of VS Code, you can use [its infrastructure for defining custom keybindings](https://code.visualstudio.com/docs/getstarted/keybindings). You can use this infrastructure with any Positron-specific commands, such as `workbench.action.executeCode.console` or `workbench.action.executeCode.silently`. As a specific example, you could add this to your user `keybindings.json` (access this file from the command palette with "Open Keyboard Shortcuts (JSON)") to make a keyboard shortcut to create a reprex from your current selection:
+
+```json
+{
+    "key": "Cmd+Shift+R",
+    "command": "workbench.action.executeCode.console",
+    "when": "editorTextFocus",
+    "args": {
+        "langId": "r",
+        "code": "reprex::reprex_selection()",
+        "focus": true
+    }
+}
+```
