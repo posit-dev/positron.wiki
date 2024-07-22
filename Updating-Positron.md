@@ -23,7 +23,7 @@ Then you can download and install the latest version of Positron via:
 
 ## Windows
 
-You can install the latest version of Positron via [scoop](https://scoop.sh/) or [winget](https://learn.microsoft.com/en-us/windows/package-manager/).
+We don't yet officially maintain Positron on Windows package managers, but you can install the latest version of Positron via [scoop](https://scoop.sh/) or [winget](https://learn.microsoft.com/en-us/windows/package-manager/) thanks to the efforts of community maintainers.
 
 ### Scoop Package Manager
 
