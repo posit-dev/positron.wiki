@@ -21,6 +21,7 @@ If you find a bug, please [open an issue](https://github.com/posit-dev/positron/
 
 - If you're not sure if it's a bug or not, ask via [GitHub Discussions](https://github.com/posit-dev/positron/discussions).
 - Search the issue tracker for related issues; your issue may already have been reported. If it has, don't move on; add a note describing your experience to the existing issue.
+- We lock older issues. If you believe you have found a problem related to a locked issue, please open a new issue, linking to the original one.
 - Try to prepare a mininally reproducible test case.
 
 ### Filing an Issue
