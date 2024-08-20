@@ -40,15 +40,14 @@ Positron requires R 4.2 or higher. To install R, follow the instructions for you
 
 Alternatively, if you'd like to have multiple R installations, [rig](https://github.com/r-lib/rig) is a great tool to manage this which works well with Positron.
 
-If you're an R package developer, you will also want to install the development versions of certain R packages, which have changes intended to make them work more smoothly in Positron. The following code snippet will install the relevant dev packages:
+If you're an R package developer, you will also want to make sure that you have the current versions of certain R packages, all of which had some recent updates to make them work more smoothly in Positron. Run one of the code snippets below to ensure that you are up-to-date:
 
 ``` r
-pak::pak("r-lib/usethis")
-pak::pak("r-lib/cli")
-pak::pak("r-lib/crayon")
-pak::pak("r-lib/rlang")
-pak::pak("r-lib/roxygen2")
-pak::pak("r-lib/pkgload")
+# if you're a pak person (we are!)
+pak::pak(c("usethis", "cli", "crayon", "rlang", "roxygen2", "pkgload"))
+
+# or using base R
+install.packages(c("usethis", "cli", "crayon", "rlang", "roxygen2", "pkgload"))
 ```
 
 ## Installing Positron
