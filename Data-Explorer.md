@@ -1,1 +1,1 @@
-See our new docs at <https://positron.posit.co/data-explorer.html>.
+See our updated docs at <https://positron.posit.co/data-explorer.html>.
