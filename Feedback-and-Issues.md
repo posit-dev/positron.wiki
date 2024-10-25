@@ -1,1 +1,1 @@
-See our new docs at <https://positron.posit.co/feedback.html>.
+See our updated docs at <https://positron.posit.co/feedback.html>.
