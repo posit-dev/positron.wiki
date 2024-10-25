@@ -1,1 +1,1 @@
-You can see our updated docs at <https://positron.posit.co/updating.html>.
+See our updated docs at <https://positron.posit.co/updating.html>.
