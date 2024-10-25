@@ -1,1 +1,1 @@
-See our new docs at <https://positron.posit.co/connections-pane.html>.
+See our updated docs at <https://positron.posit.co/connections-pane.html>.
